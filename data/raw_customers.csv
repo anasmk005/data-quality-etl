@@ -1,0 +1,11 @@
+customer_id,full_name,email,signup_date,city,total_spent
+1,  Alice Martin ,ALICE.MARTIN@example.com,2027-01-05, Paris ,"129,90 €"
+2,Bob Dupont,bob.dupont@example.com,08/01/2027,Lyon,59.90
+3,Chloé Bernard,chloe.bernard@example.com,2027-01-12,Nantes,210
+4,Alice Martin,alice.martin@example.com,2027-01-05,Paris,129.90
+5,,sans.nom@example.com,2027-01-15,Lille,45
+6,David Leroy,email-invalide,2027-01-18,Bordeaux,75
+7,Emma Petit,emma.petit@example.com,32/01/2027,Toulouse,90
+8,Farid Khan,farid.khan@example.com,2027-02-02,Marseille,-20
+9,Gina Rossi,gina.rossi@example.com,03/02/2027, Nice ,"89,50 €"
+10,Hugo Blanc,hugo.blanc@example.com,2027-02-10,Strasbourg,175.25
